@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../lib/libserver_core.a CMakeFiles/server_core.dir/Server.cpp.o CMakeFiles/server_core.dir/EventLoop.cpp.o CMakeFiles/server_core.dir/ThreadPool.cpp.o CMakeFiles/server_core.dir/http/HttpParser.cpp.o CMakeFiles/server_core.dir/http/HttpRequest.cpp.o CMakeFiles/server_core.dir/http/HttpResponse.cpp.o CMakeFiles/server_core.dir/http/Router.cpp.o CMakeFiles/server_core.dir/utils/Logger.cpp.o
+/usr/bin/ranlib ../lib/libserver_core.a

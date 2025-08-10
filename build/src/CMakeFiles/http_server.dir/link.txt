@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/mysql@8.4/lib -fsanitize=address CMakeFiles/http_server.dir/main.cpp.o -o ../bin/http_server  ../lib/libserver_core.a

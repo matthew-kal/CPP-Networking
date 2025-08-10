@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names -L/opt/homebrew/opt/mysql@8.4/lib -fsanitize=address CMakeFiles/unit_tests.dir/test_http_parser.cpp.o CMakeFiles/unit_tests.dir/test_router.cpp.o -o ../bin/unit_tests  ../lib/libserver_core.a ../lib/libgtest.a ../lib/libgtest_main.a ../lib/libgtest.a
